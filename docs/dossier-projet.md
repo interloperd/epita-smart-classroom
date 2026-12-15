@@ -216,7 +216,7 @@ Priorités selon la méthode MoSCoW (Must, Should, Could). Les tâches sont suiv
 
 ### 5.2 Trois situations réelles (webcam ou photo) et salle 3D
 
-La salle 3D (`vitrine.html`) fournit un **jeu de test synthétique annoté** : la vérité terrain est connue, ce qui permet de mesurer K1 sans image interne à l'EPITA. Elle permet de rejouer les mêmes situations (vue d'ensemble, contre-jour, rapproché, chaises en désordre).
+La salle 3D (page d'accueil `index.html`) fournit un **jeu de test synthétique annoté** : la vérité terrain est connue, ce qui permet de mesurer K1 sans image interne à l'EPITA. Elle permet de rejouer les mêmes situations (vue d'ensemble, contre-jour, rapproché, chaises en désordre).
 
 | Situation | Conditions | Objets détectés | Écarts | Durée | Observations |
 |---|---|---|---|---|---|

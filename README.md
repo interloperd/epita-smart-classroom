@@ -29,7 +29,7 @@ EPITA Smart Classroom aide un responsable non technique à vérifier la configur
 
 ### Site vitrine et salle 3D
 
-`vitrine.html` présente la solution et embarque une **salle de classe 3D générée par code (Three.js 0.160.0)**, sans aucune image réelle ni personne. Elle est configurable (tables, chaises, portables, tableau, fenêtres, porte, écran, désordre), s'affiche en **plein écran**, propose 5 points de vue et 3 éclairages (jour, soir, contre-jour), et lance la **vraie détection COCO-SSD puis l'analyse avancée OWL-ViT** sur la vue (tableau, fenêtres, porte, écran compris). La vérité terrain étant connue, elle donne directement le **taux de détection** (KPI 1). La vue est exportable en PNG pour servir d'image de test autorisée dans l'application.
+`index.html` (page d'accueil publique, sans connexion) présente la solution et embarque une **salle de classe 3D générée par code (Three.js 0.160.0)**, sans aucune image réelle ni personne. Elle est configurable (tables, chaises, portables, tableau, fenêtres, porte, écran, désordre), s'affiche en **plein écran**, propose 5 points de vue et 3 éclairages (jour, soir, contre-jour), et lance la **vraie détection COCO-SSD puis l'analyse avancée OWL-ViT** sur la vue (tableau, fenêtres, porte, écran compris). La vérité terrain étant connue, elle donne directement le **taux de détection** (KPI 1). La vue est exportable en PNG pour servir d'image de test autorisée dans l'application.
 
 ## 2. Technologies
 
@@ -50,7 +50,7 @@ Versions figées (pas de `@latest`) pour garantir la reproductibilité.
 
 ## 3. Lancer le projet en local
 
-La caméra exige un contexte sécurisé : **HTTPS ou `localhost`** (ouvrir `index.html` en `file://` ne suffit pas).
+La caméra exige un contexte sécurisé : **HTTPS ou `localhost`** (ouvrir `app.html` en `file://` ne suffit pas).
 
 ```bash
 git clone https://github.com/<votre-compte>/epita-smart-classroom.git
@@ -168,7 +168,7 @@ Pistes suivantes : Content-Security-Policy stricte, comptes nominatifs (Cloudfla
 
 ```
 epita-smart-classroom/
-├── index.html          # structure (accueil, audit, configuration, tableau de bord, rapport)
+├── app.html            # application, connexion requise : (accueil, audit, configuration, tableau de bord, rapport)
 ├── style.css           # design system (violet #5B2D8E, Montserrat)
 ├── registry.js         # base D1/R2, registre des anomalies, archives
 ├── scan.js             # mode Scan vidéo (HUD, suivi d'objets) + ambiance sonore (YAMNet)
@@ -176,7 +176,7 @@ epita-smart-classroom/
 ├── lib/api.js          # utilitaires de l'API
 ├── schema.sql          # schéma D1
 ├── app.js              # caméra, détection, qualité de prise de vue, audit, KPI, rapport, erreurs
-├── vitrine.html / vitrine.css / vitrine.js   # site vitrine + salle de classe 3D
+├── index.html / vitrine.css / vitrine.js     # page d'accueil publique : site vitrine + salle de classe 3D
 ├── assets/favicon.svg
 └── docs/dossier-projet.md   # cadrage, backlog, KPI, tests, risques
 ```
